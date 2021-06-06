@@ -1,6 +1,6 @@
 Welcome to the slogan wiki!
 
-A [slogan is a memorable motto or phrase](https://slogangeneratorpro.com/youtube-channel) used in a clan, political, commercial, religious, and other context as a repetitive expression of an idea or purpose, with the goal of persuading members of the public or a more defined target group. The Oxford Dictionary of English defines a slogan as "a short and striking or memorable phrase used in advertising." A slogan usually has the attributes of being memorable, very concise and appealing to the audience.
+A [slogan is a memorable motto or phrase](https://slogangeneratorpro.com/) used in a clan, political, commercial, religious, and other context as a repetitive expression of an idea or purpose, with the goal of persuading members of the public or a more defined target group. The Oxford Dictionary of English defines a slogan as "a short and striking or memorable phrase used in advertising." A slogan usually has the attributes of being memorable, very concise and appealing to the audience.
 
 
 Etymology
